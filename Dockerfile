@@ -32,7 +32,7 @@ RUN apt update && \
 # Add custom config files
 #
 ADD conf_files/x86_64/supervisord.conf /etc/supervisor/conf.d/supervisord.conf
-COPY conf_files/x86_64/start-tor-browser.sh /usr/local/bin/start-tor-browser
+COPY conf_files/x86_64/with-x-display.sh /usr/local/bin/with-x-display
 COPY conf_files/x86_64/fluxbox-menu /root/.fluxbox/menu
 
 

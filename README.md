@@ -28,8 +28,8 @@ The spark for this project was [solarkennedy/ipmi-kvm-docker](https://github.com
 
 You should see the firefox and tor brower started
 
-To reopen Tor Browser after closing it, right-click an empty area of the
-VNC or noVNC desktop and choose **Tor Browser**. No container restart is needed.
+To reopen either browser, right-click an empty area of the VNC or noVNC desktop
+and choose **Tor Browser** or **Firefox ESR**. No container restart is needed.
 
 
 ### Custom resolution
