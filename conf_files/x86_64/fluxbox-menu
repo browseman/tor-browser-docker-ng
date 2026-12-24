@@ -1,0 +1,5 @@
+[begin] (Fluxbox)
+    [exec] (Tor Browser) {runuser -u browseruser -- /bin/sh /usr/local/bin/start-tor-browser}
+    [separator]
+    [include] (/etc/X11/fluxbox/fluxbox-menu)
+[end]
