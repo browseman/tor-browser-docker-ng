@@ -1,0 +1,6 @@
+[begin] (Fluxbox)
+    [exec] (Tor Browser) {runuser -u browseruser -- /usr/bin/torbrowser-launcher}
+    [exec] (Firefox ESR) {/usr/bin/firefox}
+    [separator]
+    [include] (/etc/X11/fluxbox/fluxbox-menu)
+[end]
